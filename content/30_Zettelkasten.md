@@ -1,0 +1,35 @@
+#Waypoint
+# 🌲 Índice do Jardim
+
+%% Begin Waypoint %%
+- [[acessibilidade]]
+- [[ancestralidade afro-indígena]]
+- [[bens comuns]]
+- [[capitalismo]]
+- [[código-fonte]]
+- [[Colonialismo Digital]]
+- [[concretização técnica]]
+- [[contracolonial]]
+- [[dados]]
+- [[Datacenters Comunitários Livres (DCCLs)]]
+- [[design]]
+- [[divisão do trabalho técnico]]
+- [[exploração]]
+- [[Google]]
+- [[index]]
+- [[infraestruturas]]
+- [[Marronagem]]
+- [[Meta]]
+- [[modos de vida]]
+- [[Norte Global]]
+- [[Planejamento Negro]]
+- [[Plataformas digitais]]
+- [[protocolos]]
+- [[quilombos]]
+- [[Sociotécnica]]
+- [[Sul Global]]
+- [[tecnodiversidade]]
+- [[tecnologias livres]]
+- [[vigilância]]
+
+%% End Waypoint %%
